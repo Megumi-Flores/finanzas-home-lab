@@ -1,0 +1,14 @@
+export const KNOWLEDGE = [
+{title:"SBS — Reporte de Deudas",tags:["sbs","deuda","calificación","morosidad","crédito"],url:"https://www.sbs.gob.pe/usuarios/nuestros-servicios/reporte-de-deudas",
+text:"El Reporte de Deudas SBS permite revisar información de créditos reportada por entidades supervisadas y la clasificación correspondiente. La información se actualiza periódicamente, no necesariamente en tiempo real. El reporte es un insumo para evaluar obligaciones e historial, pero no determina por sí solo la aprobación de un nuevo crédito. El usuario debe obtenerlo desde el portal oficial."},
+{title:"SUNAT — Reporte Tributario para Terceros",tags:["sunat","tributario","ingresos","renta","negocio"],url:"https://www.gob.pe/sunat",
+text:"El Reporte Tributario para Terceros puede servir para sustentar información tributaria y económica que el contribuyente autorice compartir. No equivale automáticamente a ingreso neto disponible ni garantiza que un banco lo acepte como único sustento. El usuario debe ingresar directamente a SUNAT, generar el documento y nunca compartir su Clave SOL."},
+{title:"SBS — TCEA y comparación de costos",tags:["tcea","tea","tasa","comisiones","seguros","crédito"],url:"https://www.sbs.gob.pe/usuarios",
+text:"La TCEA refleja el costo efectivo anual de un crédito considerando intereses y determinados cargos asociados según el producto y condiciones. Para comparar ofertas se debe revisar la hoja resumen, cronograma, seguros, comisiones, gastos y condiciones de prepago. No se debe concluir que una tasa nominal menor siempre representa menor costo total."},
+{title:"SBS — Educación financiera",tags:["capacidad","pago","presupuesto","deuda","finanzas"],url:"https://www.sbs.gob.pe/educacion-financiera",
+text:"La capacidad de pago requiere analizar ingresos netos, estabilidad y variabilidad de ingresos, gastos esenciales, cuotas de deudas vigentes y obligaciones futuras. Un porcentaje aislado de endeudamiento no constituye una regla universal ni una aprobación bancaria. Cada entidad aplica políticas propias."},
+{title:"Indecopi — Protección al consumidor",tags:["reclamo","fraude","banco","consumidor","operación"],url:"https://www.gob.pe/indecopi",
+text:"Ante operaciones no reconocidas, cargos indebidos o problemas con servicios financieros, el consumidor debe contactar inmediatamente a su entidad por canales oficiales, bloquear medios comprometidos cuando corresponda, conservar evidencia y solicitar un código de reclamo. Los procedimientos y plazos deben verificarse en la entidad y autoridades competentes."},
+{title:"BCRP — Información económica",tags:["bcrp","inflación","tasas","economía","perú"],url:"https://www.bcrp.gob.pe/estadisticas.html",
+text:"El Banco Central de Reserva del Perú publica estadísticas e información macroeconómica. Los indicadores generales no representan una oferta crediticia individual ni sustituyen las condiciones contractuales de bancos y cajas."}
+];
